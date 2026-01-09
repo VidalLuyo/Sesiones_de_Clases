@@ -16,7 +16,7 @@ public class Cliente {
     @SequenceGenerator(name = "seq_cliente", sequenceName = "sql_cliente", allocationSize = 1)
     private Long clienteId;
 
-    @Column(name = "nombre")
+    @Column(name = "nombres")
     private String nombres;
 
     @Column(name = "apellidos")
