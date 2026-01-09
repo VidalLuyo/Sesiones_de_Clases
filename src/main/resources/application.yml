@@ -1,0 +1,19 @@
+# Configuracion del puerto
+server:
+  port: 8085
+
+# Configuracion de la conexion
+spring:
+  application:
+    name: Sistema
+  datasource:
+    url: jdbc:oracle:thin:@localhost:15021:XE
+    username: Proyecto_db
+    password: ORCL1234
+    driver-class-name: oracle.jdbc.OracleDriver
+
+    jpa:
+      hibernate:
+        ddl-auto: none # Valida q las tablas existan
+      show-sql: true
+
