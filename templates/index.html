@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{url_for('static', filename='css/style.css')}}">
+    <link rel="stylesheet" href="../static/css/style.css">
+    <title>Login</title>
+</head>
+<body>
+    <div class="container">
+
+        <!-- Inicio Login -->
+        <div id="login-form">
+            <form onsubmit="login(event)">
+                <div class="form-group">
+                    <label>Gmail:</label>
+                    <input type="email" id="login-email" required>
+                </div>
+                <div class="form-group">
+                    <label>Contraseña:</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <button type="submit"> Ingresar </button>
+            </form>
+            <div class="toggle">
+                <a href="#" onclick="showRegister()"> Registrate </a>
+            </div>
+        </div>
+        <!-- Cierre Login -->
+
+        <!-- Inicio Registro -->
+         <div id="register-form">
+            <h2>Crear una cuenta</h2>
+            <form onsubmit="register(event)">
+                <!-- Nombres -->
+                 <div class="form-group">
+                    <label>Nombres: </label>
+                    <input type="text" id="reg-names" required>
+                </div>
+                <!-- Apellidos -->
+                <div class="form-group">
+                    <label>Apellidos: </label>
+                    <input type="text" id="reg-surnames" required>
+                </div>
+                <!-- Gmail -->
+                <div class="form-group">
+                    <label>Gmail: </label>
+                    <input type="email" id="reg-email" required>
+                </div>
+                <!-- Celular -->
+                <div class="form-group">
+                    <label>Celular: </label>
+                    <input type="email" id="reg-phone" required>
+                </div>
+                <!-- Rol -->
+                <div class="form-group">
+                    <label>Rol: </label>
+                    <select id="reg-role" required>
+                        <option value="">Seleccionar</option>
+                        <option value="director">Director</option>
+                        <option value="profesor">Profesor</option>
+                        <option value="padre de familia">Padre de Familia</option>
+                    </select>
+                </div>
+                <!-- Contraseña -->
+                <div class="form-group">
+                    <label>Contraseña: </label>
+                    <input type="password" id="reg-password" required>
+                </div>
+                <button type="submit">Registrarse</button>
+            </form>
+            <div class="toggle">
+                <a href="#" onclick="showLogin()">Volver al login</a>
+            </div>
+         </div>
+
+    </div>
+
+    <script src="{{url_for('static', filename='js/app.js')}}"></script>
+    <script src="../static/js/app.js"></script>
+
+</body>
+</html>
